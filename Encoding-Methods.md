@@ -18,7 +18,7 @@ This method is based on ASCII and works the same. The only difference is that be
 * Redundant encoding makes searching for signatures take a tiny bit longer if someone doesn't know what they're doing.
 
 ### Cons of Hex:
-* Colors are very uniform and not diverse (15 possible values for R, 15 for G, and 15 for B) and it often comes out dark + close to grayscale most of the time.
+* Colors are very uniform and not diverse (16 possible values for R, 16 for G, and 16 for B) and it often comes out dark + close to grayscale most of the time.
 * Twice the number of pixels that ASCII uses.
 
 ***
