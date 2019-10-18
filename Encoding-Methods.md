@@ -1,7 +1,7 @@
 This goes over the encoding methods offered by the program.
 
 # Method 1: ASCII
-ASCII encoding is the default method. Every character you type in has a byte value associated with it (some have two, these are not supported). Similarly, RGB colors have 3 bytes associated with them. This method takes in what you type, converts the text into its number byte value, and sets the R, G, and B components of the pixel to that color. For instance, the text `Xan` becomes a pixel with `RGB[88, 97, 110]`. You can get this color back to text by copying the pixel(s) hex color codes and putting them into a hex translator. For instance, the word `Xan` conveniently perfectly maps into one pixel. Its hex color code is `58 61 6E`, which if you put that into a hex translator, comes out to be `Xan`
+ASCII encoding is the default method. Every character you type in has a byte value associated with it. Similarly, RGB colors have 3 bytes associated with them. This method takes in what you type, converts the text into its number byte value, and sets the R, G, and B components of the pixel to that color. For instance, the text `Xan` becomes a pixel with `RGB[88, 97, 110]`. You can get this color back to text by copying the pixel(s) hex color codes and putting them into a hex translator. For instance, the word `Xan` conveniently perfectly maps into one pixel. Its hex color code is `58 61 6E`, which if you put that into a hex translator, comes out to be `Xan`
 
 ### Pros of ASCII:
 * Relatively small signature size, three letters is one pixel.
