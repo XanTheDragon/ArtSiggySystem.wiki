@@ -33,8 +33,3 @@ This method is identical to Hex, except instead of converting your text to Hex b
 ### Cons of Base64:
 * Certain combos can leave a lot of empty space, resulting in zero values for a color, leaving odd red pixels at the end of a sequence.
 * Takes more space than ASCII
-
-***
-
-# Method 4: LSB
-LSB stands for "Least Significant Bit"
