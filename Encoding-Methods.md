@@ -31,5 +31,4 @@ This method is identical to Hex, except instead of converting your text to Hex b
 * Colors are fairly diverse but are different than ASCII, so if colors don't work well in ASCII this may work as an alternative.
 
 ### Cons of Base64:
-* Certain combos can leave a lot of empty space, resulting in zero values for a color, leaving odd red pixels at the end of a sequence.
 * Takes more space than ASCII
